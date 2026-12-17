@@ -1,5 +1,4 @@
 
-// @ts-expect-error: Expo handles global CSS imports at build time.
 import "../global.css";
 
 import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
